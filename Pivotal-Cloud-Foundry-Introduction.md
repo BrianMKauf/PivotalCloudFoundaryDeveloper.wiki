@@ -32,7 +32,7 @@
 * Applications
 * Data
 
-### Iaas Manages:
+### Iaas/PCF Manages:
 * Runtime
 * Middleware
 * O/S
