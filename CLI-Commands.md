@@ -13,3 +13,6 @@ To allocate memory:
 
 To generate random URI
 `cf push <name-of-app> --random-route
+
+To see all apps running in an org and space: `cf apps`
+
