@@ -1,3 +1,3 @@
 ## PCF Developer
-[[Pivotal Cloud Foundry Introduction]]
-[[CLI Commands]]
+* [[Pivotal Cloud Foundry Introduction]]
+* [[CLI Commands]]
